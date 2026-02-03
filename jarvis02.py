@@ -212,7 +212,7 @@ def handle_commands(command):
 def ask_deepseek(prompt):
     conversation_history.append({"role": "user", "content": prompt})
     headers = {
-        "Authorization": "Bearer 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",
+        "Authorization": "Your API KEY",
         "Content-Type": "application/json"
     }
     payload = {"model": "deepseek/deepseek-chat", "messages": conversation_history}
@@ -393,3 +393,4 @@ append_text("🤖 Jarvis is ready...\n")
 speak("Hello, I am Jarvis. How can I help you?")
 
 root.mainloop()
+
